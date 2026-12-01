@@ -39,7 +39,7 @@ Experimental Malayalam offline: uses a community int8 ONNX conversion (akm9191/o
 
 Inline formatting: whole sentences are translated at once so meaning stays together (an earlier version translated the text between tags separately and lost a negation). Tags around a whole line are kept. Tags inside a sentence are dropped, the cue is marked "some tags were dropped", and the page asks before download.
 
-Not covered offline: Tamil, Telugu, Kannada, Bengali, Urdu, Portuguese, Malay and Tulu. A larger multilingual model (M2M100, Fork-and-Use License (permission required to modify)) was tried for Malayalam and crashed the browser tab on the 2 GB test machine, so it is not shipped. Telugu and Tulu are not in that model's language list.
+Not covered offline: Tamil, Telugu, Kannada, Bengali, Urdu, Portuguese, Malay and Tulu. A larger multilingual model (M2M100, MIT) was tried for Malayalam and crashed the browser tab on the 2 GB test machine, so it is not shipped. Telugu and Tulu are not in that model's language list.
 
 ## Build and test
 
