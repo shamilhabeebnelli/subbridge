@@ -7,7 +7,7 @@
     "test": "node --test test.mjs",
     "test:browser": "node browser-test.mjs && node eta-test.mjs && node local-ui-test.mjs && node fail-test.mjs file && node fail-test.mjs blocked"
   },
-  "license": "MIT",
+  "license": "Fork-and-Use License (permission required to modify)",
   "type": "module",
   "dependencies": {
     "preact": "^10.26.0",

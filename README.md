@@ -2,7 +2,7 @@
 
 # SubBridge (limited beta)
 
-A web page for translating SRT subtitle files with a reviewable grid. One HTML file, no account, MIT, free. Live at https://subtranslator.denelli.in
+A web page for translating SRT subtitle files with a reviewable grid. One HTML file, no account, Fork-and-Use License (permission required to modify), free. Live at https://subtranslator.denelli.in
 
 Status: limited beta. It is not a finished all-language, whole-film translator. The online engine (MyMemory) allows about 5000 characters a day and quality varies. The offline engine has no daily service limit but covers six languages plus an EXPERIMENTAL Malayalam option. Tamil, Telugu, Kannada, Bengali, Urdu, Portuguese and Malay work only through the capped online engine, and Tulu has no engine. See Limits.
 
@@ -39,7 +39,7 @@ Experimental Malayalam offline: uses a community int8 ONNX conversion (akm9191/o
 
 Inline formatting: whole sentences are translated at once so meaning stays together (an earlier version translated the text between tags separately and lost a negation). Tags around a whole line are kept. Tags inside a sentence are dropped, the cue is marked "some tags were dropped", and the page asks before download.
 
-Not covered offline: Tamil, Telugu, Kannada, Bengali, Urdu, Portuguese, Malay and Tulu. A larger multilingual model (M2M100, MIT) was tried for Malayalam and crashed the browser tab on the 2 GB test machine, so it is not shipped. Telugu and Tulu are not in that model's language list.
+Not covered offline: Tamil, Telugu, Kannada, Bengali, Urdu, Portuguese, Malay and Tulu. A larger multilingual model (M2M100, Fork-and-Use License (permission required to modify)) was tried for Malayalam and crashed the browser tab on the 2 GB test machine, so it is not shipped. Telugu and Tulu are not in that model's language list.
 
 ## Build and test
 
